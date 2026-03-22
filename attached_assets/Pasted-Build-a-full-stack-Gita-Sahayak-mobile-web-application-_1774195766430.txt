@@ -1,0 +1,38 @@
+Build a full-stack "Gita Sahayak" mobile-web application using React Native (Expo) and a Node.js backend. 
+
+### 1. CORE CONCEPT
+A spiritual AI guide that solves modern problems using Bhagavad Gita wisdom. The UI must be a minimalist, premium "Gemini-style" chat interface.
+
+### 2. TECH STACK (REPLIT OPTIMIZED)
+- Frontend: React Native Web (Expo) with NativeWind (Tailwind).
+- Backend: Node.js with Express (to proxy API calls for security).
+- AI: Google Gemini 1.5 Flash API (Free Tier).
+- Data: Integration with 'https://bhagavadgitaapi.in/' for verified Shlokas.
+- Storage: Browser LocalStorage for 'Guest' chat history.
+- Auth: Simple Firebase Google Login integration.
+
+### 3. UI/UX SPECIFICATIONS
+- Aesthetic: Modern Spiritual. Background: #FFFDF5 (Cream). Accents: #FF9933 (Saffron).
+- Layout: 
+    - Left Sidebar: History of "Old Chats" grouped by date.
+    - Main Area: A clean chat feed. 
+    - AI Responses: Use structured 'Cards' showing: [Sanskrit Shloka (Serif Font) | Translation | Modern Insight | 3 Actionable Karma Steps].
+- Features: A "Share" button to copy the Shloka and Insight to clipboard for WhatsApp.
+
+### 4. BACKEND LOGIC (The Proxy)
+- Create an endpoint /api/ask that:
+    1. Receives the user's question.
+    2. Calls Gemini 1.5 Flash with a System Prompt to identify the relevant Gita Chapter/Verse and provide a modern explanation.
+    3. Forces Gemini to output JSON: { "chapter": number, "verse": number, "insight": string, "actions": string[] }.
+    4. Simultaneously fetches the official Sanskrit text from the Bhagavad Gita API.
+    5. Returns a combined JSON object to the frontend.
+
+### 5. MONETIZATION
+- Reserve a 320x50px space at the bottom of the chat for a Google AdMob Banner.
+- Implement a logic to show a 'New Chat' interstitial placeholder.
+
+### 6. INITIALIZATION STEPS
+1. Set up the Express server in 'server.js'.
+2. Initialize the Expo web app in the 'client' folder.
+3. Configure environment variables for GEMINI_API_KEY.
+4. Create the Chat UI with a sidebar and a responsive message feed.
