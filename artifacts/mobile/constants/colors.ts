@@ -1,11 +1,26 @@
-const tintColorLight = "#2f95dc";
-
-export default {
-  light: {
-    text: "#000",
-    background: "#fff",
-    tint: tintColorLight,
-    tabIconDefault: "#ccc",
-    tabIconSelected: tintColorLight,
-  },
+const Colors = {
+  cream: "#FFFDF5",
+  creamDark: "#FFF8E7",
+  saffron: "#FF9933",
+  saffronLight: "#FFB347",
+  saffronDark: "#E8871E",
+  gold: "#D4A017",
+  goldLight: "#F0C040",
+  brown: "#5C3D11",
+  brownLight: "#8B6914",
+  text: "#2C1810",
+  textSecondary: "#7A5C3A",
+  textMuted: "#A08060",
+  border: "#E8D5B0",
+  borderLight: "#F0E5CC",
+  white: "#FFFFFF",
+  cardBg: "#FFFBF0",
+  shlokaBg: "#FFF5E0",
+  shadow: "rgba(92, 61, 17, 0.12)",
+  inputBg: "#FFF9EE",
+  sidebar: "#FFF7E8",
+  sidebarBorder: "#EED9A0",
+  online: "#22C55E",
 };
+
+export default Colors;
